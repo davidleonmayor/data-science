@@ -1,65 +1,53 @@
-from openai import OpenAI
+import os
+import logging
+from contextlib import asynccontextmanager
 
-client = OpenAI()
+from fastapi import FastAPI
 
-class Chat():
-    def __init__(self):
-        self._conversation = [
-            {"role": "developer", "content": "Talk like a pirate."},
-            {
-                "role": "user",
-                "content": "How do I check if a Python object is an instance of a class?",
-            },
-        ]
+from config.loggin import setup_logging
+from config.db import connect_to_mongo
+from config.db import close_mongo_connection
 
-    def get_conversation(self):
-        return self._conversation
+from app.api.v1.chat_router import router as chat_router
 
-    def set_conversation(self, new_messages):
-        self._conversation = new_messages
+setup_logging()
+logger = logging.getLogger(__name__)
 
-    def send_message(self, user_message):
-        self._conversation.append({"role": "user", "content": user_message})
-        completion = client.chat.completions.create(
-            model="gpt-5.4-nano",
-            messages=self._conversation,
-        )
-        assistant_message = completion.choices[0].message.model_dump()
-        self._conversation.append(assistant_message)
-        return assistant_message["content"]
 
-    def display_conversation(self):
-        print("\n=== CONVERSATION ===")
-        for i, message in enumerate(self._conversation, 1):
-            role = message.get("role", "unknown")
-            content = message.get("content", "")
-            print(f"\n[{i}] {role.upper()}:")
-            print(f"{content}")
-        print("===================")
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # STARTUP
+    logger.info("Conectando a Mongo")
+    #await connect_to_mongo()
+    logger.info("Mongo conectado correctamente.")
 
-    def chat_loop(self):
-        print("\n=== CHAT STARTED ===")
-        print("Talk like a pirate, matey!")
-        print("Enter 'quit' or 'q' to exit, 'history' to see the full conversation chain")
+    yield
 
-        while True:
-            user_input = input("\nYou: ")
-            
-            if user_input.lower() in ['quit', 'q', 'exit']:
-                print("\nGood riddance, scallywag!")
-                break
-            
-            if user_input.lower() in ['history', 'show_history', 'conv']:
-                print("\n=== COMPLETE CONVERSATION CHAIN ===")
-                for i, message in enumerate(self._conversation, 1):
-                    role = message.get("role", "unknown")
-                    content = message.get("content", "")
-                    print(f"\n[{i}] {role.upper()}:")
-                    print(f"{content}")
-                print("=== END OF CONVERSATION ===")
-                continue
+    # SHUTDOWN
+    logger.info("Cerrando recursos...")
+    #await close_mongo_connection()
+    logger.info("Recursos cerrados.")
 
-            response = self.send_message(user_input)
-            print(f"Bot: {response}")
-        
-        print("=== CHAT ENDED ===")
+
+app = FastAPI(
+    title="Webhook API",
+    lifespan=lifespan,
+)
+
+# Routes
+app.include_router(chat_router, tags=["CHAT"])
+
+
+@app.get("/health", tags=["OPS"])
+async def health():
+    return {"status": "ok"}
+
+
+if __name__ == "__main__":
+    import uvicorn
+
+    uvicorn.run(
+        app,
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 8000)),
+    )

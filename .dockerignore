@@ -1,0 +1,94 @@
+.env
+.git
+.gitignore
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+home/
+
+# Temp
+/tmp/
+var/log/
+
+# Archive
+*.tar
+*.tar.gz
+*.tgz
+
+# Virtual environment
+venv/
+ENV/
+env/
+.env/
+
+# Data directories (MongoDB is handled via docker-compose volume)
+/data/
+var/lib/mongodb/
+
+# Logs and cache
+logs/
+cache/
+*.log
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker-specific
+Dockerfile*
+docker-compose*.yml
+
+# GitHub Actions
+.github/
+
+# Other version control
+.svn/
+.hg/
+.git/
+
+# System temporary files
+*.tmp
+*.temp
+
+# macOS
+.DS_Store
+.AppleDouble
