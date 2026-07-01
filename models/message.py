@@ -1,16 +1,14 @@
 from dataclasses import dataclass
 from datetime import datetime
-from typing import Optional, List, Dict, Any
+from typing import Optional, Dict, Any
 from zoneinfo import ZoneInfo
 
 TZ_MADRID = ZoneInfo("Europe/Madrid")
 
 @dataclass
 class Message:
-    #tokens: int = 0
     message_id: Optional[int] = None  # ID consecutivo
     content: str = ""
-    message_type: str = None
     message_role: str = "user" # 'user', 'assistant, 'system'
     timestamp: Optional[datetime] = None
 
@@ -18,8 +16,6 @@ class Message:
         return {
             "message_id": self.message_id,
             "content": self.content,
-            "tokens": self.tokens,
-            "message_type": self.message_type,
             "message_role": self.message_role,
             "timestamp": self.timestamp or datetime.now(TZ_MADRID),
         }
@@ -44,8 +40,6 @@ class Message:
         return cls(
             message_id=data.get('message_id'),
             content=data['content'],
-            tokens=data['tokens'] if 'tokens' in data else 0,
-            message_type=data['message_type'],
             message_role=data['message_role'],
             timestamp=timestamp,
         )

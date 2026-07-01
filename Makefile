@@ -1,4 +1,4 @@
-start01:
+start:
 	python main.py
 
 start02:
@@ -16,7 +16,7 @@ start05:
 help:
 	@echo "Available commands:"
 	@echo "  make start - Start the chat"
-	@echo "  make start01 - Start project 01"
+	@echo "  make start01 - Start project"
 	@echo "  make start02 - Start project 02"
 	@echo "  make start03 - Start project 03"
 	@echo "  make start04 - Start project 04"

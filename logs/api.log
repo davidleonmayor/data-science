@@ -20,3 +20,262 @@
 2026-06-25 13:31:42 | INFO | __main__:lifespan:29 | Recursos cerrados.
 2026-06-25 13:31:46 | INFO | __main__:lifespan:20 | Conectando a Mongo
 2026-06-25 13:31:46 | INFO | __main__:lifespan:22 | Mongo conectado correctamente.
+2026-06-27 10:55:35 | INFO | __main__:lifespan:20 | Conectando a Mongo
+2026-06-27 10:55:35 | INFO | __main__:lifespan:22 | Mongo conectado correctamente.
+2026-06-27 11:03:02 | INFO | __main__:lifespan:27 | Cerrando recursos...
+2026-06-27 11:03:02 | INFO | __main__:lifespan:29 | Recursos cerrados.
+2026-06-27 11:03:30 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-06-27 11:03:30 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-06-27 11:04:59 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-06-27 11:04:59 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-06-27 11:05:53 | INFO | __main__:lifespan:21 | Conectando a Mongo
+2026-06-27 11:06:23 | ERROR | config.db:connect_to_mongo:21 | ❌ Error conectando a MongoDB: mongodb:27017: [Errno -2] Name or service not known (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3f927187e0f04dce0640ae, topology_type: Unknown, servers: [<ServerDescription ('mongodb', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongodb:27017: [Errno -2] Name or service not known (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-06-27 12:11:03 | INFO | __main__:lifespan:21 | Conectando a Mongo
+2026-06-27 12:11:33 | ERROR | config.db:connect_to_mongo:21 | ❌ Error conectando a MongoDB: mongodb:27017: [Errno -2] Name or service not known (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3fa1b72b73a13eccea228f, topology_type: Unknown, servers: [<ServerDescription ('mongodb', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongodb:27017: [Errno -2] Name or service not known (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-06-27 15:50:34 | INFO | __main__:lifespan:21 | Conectando a Mongo
+2026-06-27 15:51:04 | ERROR | config.db:connect_to_mongo:21 | ❌ Error conectando a MongoDB: mongodb:27017: [Errno -2] Name or service not known (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3fd52a6257f697c22e512f, topology_type: Unknown, servers: [<ServerDescription ('mongodb', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('mongodb:27017: [Errno -2] Name or service not known (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2026-06-27 16:23:29 | INFO | __main__:lifespan:21 | Conectando a Mongo
+2026-06-27 16:23:29 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-27 16:23:29 | INFO | __main__:lifespan:23 | Mongo conectado correctamente.
+2026-06-27 16:23:34 | INFO | __main__:lifespan:28 | Cerrando recursos...
+2026-06-27 16:23:34 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-27 16:23:34 | INFO | __main__:lifespan:30 | Recursos cerrados.
+2026-06-27 16:23:44 | INFO | __main__:lifespan:21 | Conectando a Mongo
+2026-06-27 16:23:44 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-27 16:23:44 | INFO | __main__:lifespan:23 | Mongo conectado correctamente.
+2026-06-27 17:19:07 | INFO | __main__:lifespan:28 | Cerrando recursos...
+2026-06-27 17:19:07 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-27 17:19:07 | INFO | __main__:lifespan:30 | Recursos cerrados.
+2026-06-29 15:44:13 | INFO | __main__:lifespan:21 | Conectando a Mongo
+2026-06-29 15:44:14 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-29 15:44:14 | INFO | __main__:lifespan:23 | Mongo conectado correctamente.
+2026-06-29 16:33:47 | INFO | __main__:lifespan:28 | Cerrando recursos...
+2026-06-29 16:33:47 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-29 16:33:47 | INFO | __main__:lifespan:30 | Recursos cerrados.
+2026-06-29 16:34:51 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-06-29 16:34:51 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-29 16:34:51 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-06-29 16:36:06 | INFO | main:lifespan:22 | Conectando a Mongo
+2026-06-29 16:36:06 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-29 16:36:06 | INFO | main:lifespan:24 | Mongo conectado correctamente.
+2026-06-29 16:36:06 | INFO | main:lifespan:29 | Cerrando recursos...
+2026-06-29 16:36:06 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-29 16:36:06 | INFO | main:lifespan:31 | Recursos cerrados.
+2026-06-29 16:36:24 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-06-29 16:36:24 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-29 16:36:24 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-06-29 16:37:39 | INFO | main:lifespan:22 | Conectando a Mongo
+2026-06-29 16:37:39 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-29 16:37:39 | INFO | main:lifespan:24 | Mongo conectado correctamente.
+2026-06-29 16:38:26 | INFO | app.api.controller.chat_controller:handle_chat:24 | Nueva sesión: 0d434164-03a6-46c0-be6e-ee9fc524a50d
+2026-06-29 16:40:48 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 17:16:23 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-06-29 17:16:23 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-29 17:16:23 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-06-29 17:16:39 | INFO | app.api.services.session_service:load:21 | Sesión nueva: 3e309908-27c9-4f73-a490-7864398f11f3
+2026-06-29 17:16:42 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 17:16:42 | INFO | app.api.services.openai_service:complete:28 | OpenAI respondió (520 chars)
+2026-06-29 17:16:42 | INFO | app.api.services.session_service:save:38 | Sesión guardada: 3e309908-27c9-4f73-a490-7864398f11f3
+2026-06-29 17:19:20 | INFO | app.api.services.session_service:load:21 | Sesión nueva: b005d8ba-dc06-4d03-867b-182786e0fb71
+2026-06-29 17:19:24 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 17:19:24 | INFO | app.api.services.openai_service:complete:28 | OpenAI respondió (786 chars)
+2026-06-29 17:19:24 | INFO | app.api.services.session_service:save:38 | Sesión guardada: b005d8ba-dc06-4d03-867b-182786e0fb71
+2026-06-29 17:20:18 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-06-29 17:20:18 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-29 17:20:18 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-06-29 17:20:23 | INFO | app.api.services.session_service:load:21 | Sesión nueva: 61caceed-8929-4444-82e6-16ac023b2201
+2026-06-29 17:20:27 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 17:20:27 | INFO | app.api.services.openai_service:complete:28 | OpenAI respondió (700 chars)
+2026-06-29 17:20:27 | INFO | app.api.services.session_service:save:38 | Sesión guardada: 61caceed-8929-4444-82e6-16ac023b2201
+2026-06-29 17:21:15 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-06-29 17:21:15 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-29 17:21:15 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-06-29 17:29:45 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-06-29 17:29:46 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-29 17:29:46 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-06-29 17:30:39 | INFO | app.api.services.session_service:load:27 | Sesión nueva: d27c0683-ff76-4548-8399-44e4ea57841a
+2026-06-29 17:30:42 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 17:30:42 | INFO | app.api.services.openai_service:complete:58 | OpenAI respondió (216 chars)
+2026-06-29 17:30:42 | INFO | app.api.services.session_service:save:44 | Sesión guardada: d27c0683-ff76-4548-8399-44e4ea57841a
+2026-06-29 17:31:02 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 98a7f3cb-045b-4d7c-9539-88ea5cd24b10
+2026-06-29 17:31:03 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 17:31:03 | INFO | app.api.services.openai_service:complete:58 | OpenAI respondió (194 chars)
+2026-06-29 17:31:03 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 98a7f3cb-045b-4d7c-9539-88ea5cd24b10
+2026-06-29 21:35:50 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-06-29 21:35:50 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-29 21:35:50 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-06-29 21:36:47 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-06-29 21:36:47 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-29 21:36:47 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-06-29 21:37:39 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 12346412-a880-47b3-9d2f-d3f6ca7e5cd0
+2026-06-29 21:37:44 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 21:37:44 | INFO | _fc_handler:run:77 | OpenAI respondió (584 chars)
+2026-06-29 21:37:44 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 12346412-a880-47b3-9d2f-d3f6ca7e5cd0
+2026-06-29 21:38:10 | INFO | app.api.services.session_service:load:27 | Sesión nueva: db68a7e1-00b5-4870-9d87-36948ad98f40
+2026-06-29 21:38:12 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 21:38:12 | INFO | _fc_handler:run:77 | OpenAI respondió (259 chars)
+2026-06-29 21:38:12 | INFO | app.api.services.session_service:save:44 | Sesión guardada: db68a7e1-00b5-4870-9d87-36948ad98f40
+2026-06-30 01:12:05 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-06-30 01:12:05 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-06-30 01:12:05 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-06-30 01:12:05 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-06-30 01:12:05 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-30 01:12:05 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-06-30 01:12:34 | INFO | app.api.services.session_service:load:27 | Sesión nueva: dc9db9f4-d5c1-43e4-8fea-3f44beb56359
+2026-06-30 01:12:36 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-30 01:12:36 | INFO | _fc_handler:run:77 | OpenAI respondió (283 chars)
+2026-06-30 01:12:37 | INFO | app.api.services.session_service:save:44 | Sesión guardada: dc9db9f4-d5c1-43e4-8fea-3f44beb56359
+2026-06-30 01:13:19 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 21663c36-dac2-411c-8b73-d30e9164fecc
+2026-06-30 01:13:21 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-30 01:13:21 | INFO | _fc_handler:run:77 | OpenAI respondió (300 chars)
+2026-06-30 01:13:21 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 21663c36-dac2-411c-8b73-d30e9164fecc
+2026-06-30 01:14:38 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 261b430f-c0b7-4da7-ac2c-774fb85dec34
+2026-06-30 01:14:40 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-30 01:14:40 | INFO | _fc_handler:run:77 | OpenAI respondió (449 chars)
+2026-06-30 01:14:40 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 261b430f-c0b7-4da7-ac2c-774fb85dec34
+2026-06-30 01:15:49 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 3de60ef1-4754-4df7-a0c5-243f05a0eda2
+2026-06-30 01:15:51 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-30 01:15:51 | INFO | _fc_handler:run:81 | OpenAI llamó tool: save_contact_info
+2026-06-30 01:15:51 | WARNING | _fc_contact:execute:68 | Validación fallida: ['Email inválido: The part after the @-sign is not valid. It should have a period.', 'Teléfono inválido. Debe ser un número colombiano de 10 dígitos que empiece en 3 (ej: 3001234567 o +57 300 123 4567).']
+2026-06-30 01:15:51 | INFO | _fc_handler:run:106 | Tool save_contact_info → {"success": false, "errors": ["Email inv\u00e1lido: The part after the @-sign is not valid. It should have a period.", "Tel\u00e9fono inv\u00e1lido. Debe ser un n\u00famero colombiano de 10 d\u00edgitos que empiece en 3 (ej: 3001234567 o +57 300 123 4567)."]}
+2026-06-30 01:15:54 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-30 01:15:54 | INFO | _fc_handler:run:118 | OpenAI respondió tras tool call (615 chars)
+2026-06-30 01:15:54 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 3de60ef1-4754-4df7-a0c5-243f05a0eda2
+2026-06-30 01:17:03 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 4cab27a5-1571-4a58-8a93-d626adce1ada
+2026-06-30 01:17:05 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-30 01:17:05 | INFO | _fc_handler:run:81 | OpenAI llamó tool: save_contact_info
+2026-06-30 01:17:05 | INFO | _fc_contact:execute:71 | Contacto validado — email=sanpito@gmail.com phone=3052891377
+2026-06-30 01:17:05 | INFO | _fc_handler:run:106 | Tool save_contact_info → {"success": true, "email": "sanpito@gmail.com", "phone": "3052891377"}
+2026-06-30 01:17:06 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-30 01:17:06 | INFO | _fc_handler:run:118 | OpenAI respondió tras tool call (146 chars)
+2026-06-30 01:17:06 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 4cab27a5-1571-4a58-8a93-d626adce1ada
+2026-06-30 01:17:43 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 193fa48e-6f5f-4406-8c0e-37d85d9408c4
+2026-06-30 01:17:45 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-30 01:17:45 | INFO | _fc_handler:run:77 | OpenAI respondió (301 chars)
+2026-06-30 01:17:45 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 193fa48e-6f5f-4406-8c0e-37d85d9408c4
+2026-06-30 01:44:33 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-06-30 01:44:33 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-06-30 01:44:33 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-07-01 01:54:51 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-07-01 01:54:51 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 01:54:51 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 01:55:16 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 08b4791d-29bf-4deb-98d0-534d57832da8
+2026-07-01 01:55:20 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 01:55:20 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 08b4791d-29bf-4deb-98d0-534d57832da8
+2026-07-01 01:56:21 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 478240b8-414d-4326-8631-9c9a0244ef21
+2026-07-01 01:56:23 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 01:56:23 | INFO | _fc_contact:save_contact_info:83 | Contacto validado — email=davidleon@gmail.com phone=3052891371
+2026-07-01 01:56:23 | INFO | app.api.controller.chat_controller:handle_chat:52 | Función ejecutada: save_contact_info → {"success": true, "email": "davidleon@gmail.com", "phone": "3052891371"}
+2026-07-01 01:56:24 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 01:56:24 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 478240b8-414d-4326-8631-9c9a0244ef21
+2026-07-01 01:56:49 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 78d61533-e2d0-4c3a-bd65-7ae4a8f07f7d
+2026-07-01 01:56:50 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 01:56:50 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 78d61533-e2d0-4c3a-bd65-7ae4a8f07f7d
+2026-07-01 11:08:59 | INFO | main:lifespan:22 | Conectando a Mongo
+2026-07-01 11:08:59 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 11:08:59 | INFO | main:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 11:09:05 | INFO | main:lifespan:29 | Cerrando recursos...
+2026-07-01 11:09:05 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-07-01 11:09:05 | INFO | main:lifespan:31 | Recursos cerrados.
+2026-07-01 12:25:07 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-07-01 12:25:07 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 12:25:07 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 12:25:09 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-07-01 12:25:09 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-07-01 12:25:09 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-07-01 12:25:38 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-07-01 12:25:38 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 12:25:38 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 12:25:43 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-07-01 12:25:43 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-07-01 12:25:43 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-07-01 12:26:00 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-07-01 12:26:00 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 12:26:00 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 12:26:09 | INFO | app.api.services.session_service:load:27 | Sesión nueva: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:26:13 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:26:13 | INFO | app.api.services.session_service:save:44 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:26:43 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-07-01 12:26:43 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-07-01 12:26:43 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-07-01 12:46:01 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-07-01 12:46:01 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 12:46:01 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 12:46:07 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (3 mensajes)
+2026-07-01 12:46:10 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:46:10 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:48:07 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (5 mensajes)
+2026-07-01 12:48:09 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:48:09 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:48:29 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (7 mensajes)
+2026-07-01 12:48:32 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:48:32 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:48:49 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (9 mensajes)
+2026-07-01 12:48:51 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:48:51 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:49:18 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (11 mensajes)
+2026-07-01 12:49:20 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:49:20 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:49:52 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (13 mensajes)
+2026-07-01 12:49:54 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:49:54 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:50:07 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (15 mensajes)
+2026-07-01 12:50:09 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:50:09 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:50:22 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (17 mensajes)
+2026-07-01 12:50:25 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:50:25 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:53:07 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (19 mensajes)
+2026-07-01 12:53:09 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:53:09 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:54:45 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (21 mensajes)
+2026-07-01 12:54:46 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:54:46 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:55:01 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (23 mensajes)
+2026-07-01 12:55:02 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:55:02 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:55:28 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (25 mensajes)
+2026-07-01 12:55:29 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:55:29 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:55:53 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (27 mensajes)
+2026-07-01 12:55:54 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:55:54 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 12:56:40 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (29 mensajes)
+2026-07-01 12:56:41 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:56:41 | INFO | _fc_send_email:send_email:61 | [SIMULATED] Email a juan@gmail.com | Asunto: Tarea
+2026-07-01 12:56:41 | INFO | app.api.controller.chat_controller:handle_chat:70 | Función ejecutada: send_email → {"success": true, "message": "Enviado..."}
+2026-07-01 12:56:42 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 12:56:42 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 16:21:39 | INFO | main:lifespan:22 | Conectando a Mongo
+2026-07-01 16:21:39 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 16:21:39 | INFO | main:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 16:21:39 | INFO | main:lifespan:29 | Cerrando recursos...
+2026-07-01 16:21:39 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-07-01 16:21:39 | INFO | main:lifespan:31 | Recursos cerrados.
+2026-07-01 17:11:38 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-07-01 17:11:38 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 17:11:38 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 17:12:02 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (33 mensajes)
+2026-07-01 17:12:06 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 17:12:06 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 17:12:30 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (35 mensajes)
+2026-07-01 17:13:22 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (35 mensajes)
+2026-07-01 17:13:24 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 17:13:24 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 17:13:48 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (37 mensajes)
+2026-07-01 17:13:49 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 17:13:50 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 17:15:48 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 17:15:48 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 17:16:52 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-07-01 17:16:52 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-07-01 17:16:52 | INFO | __main__:lifespan:31 | Recursos cerrados.
+2026-07-01 17:32:32 | INFO | __main__:lifespan:22 | Conectando a Mongo
+2026-07-01 17:32:32 | INFO | config.db:connect_to_mongo:18 | ✅ Conectado a MongoDB
+2026-07-01 17:32:32 | INFO | __main__:lifespan:24 | Mongo conectado correctamente.
+2026-07-01 17:33:09 | INFO | app.api.services.session_service:load:25 | Sesión cargada: 54e2c2a0-7836-45fe-8155-91584c02b415 (37 mensajes)
+2026-07-01 17:33:12 | INFO | httpx:_send_single_request:1740 | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-01 17:33:12 | INFO | app.api.services.session_service:save:45 | Sesión guardada: 54e2c2a0-7836-45fe-8155-91584c02b415
+2026-07-01 21:03:52 | INFO | __main__:lifespan:29 | Cerrando recursos...
+2026-07-01 21:03:52 | INFO | config.db:close_mongo_connection:59 | ❌ Conexión MongoDB cerrada
+2026-07-01 21:03:52 | INFO | __main__:lifespan:31 | Recursos cerrados.

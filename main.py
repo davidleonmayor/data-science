@@ -4,11 +4,13 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
+from config.env import settings
 from config.loggin import setup_logging
 from config.db import connect_to_mongo
 from config.db import close_mongo_connection
 
-from app.api.v1.chat_router import router as chat_router
+from app.api.v1.message_router import message_router
+
 
 setup_logging()
 logger = logging.getLogger(__name__)
@@ -18,14 +20,14 @@ logger = logging.getLogger(__name__)
 async def lifespan(app: FastAPI):
     # STARTUP
     logger.info("Conectando a Mongo")
-    #await connect_to_mongo()
+    await connect_to_mongo()
     logger.info("Mongo conectado correctamente.")
 
     yield
 
     # SHUTDOWN
     logger.info("Cerrando recursos...")
-    #await close_mongo_connection()
+    await close_mongo_connection()
     logger.info("Recursos cerrados.")
 
 
@@ -35,7 +37,7 @@ app = FastAPI(
 )
 
 # Routes
-app.include_router(chat_router, tags=["CHAT"])
+app.include_router(message_router, tags=["message"])
 
 
 @app.get("/health", tags=["OPS"])
@@ -49,5 +51,5 @@ if __name__ == "__main__":
     uvicorn.run(
         app,
         host="0.0.0.0",
-        port=int(os.environ.get("PORT", 8000)),
+        port=int(settings.PORT | 8000),
     )

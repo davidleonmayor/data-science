@@ -9,6 +9,9 @@ ENV_FILE = PROJECT_ROOT / ".env"
 
 
 class Settings(BaseSettings):
+    # Env config
+    PORT: int
+    
     # Mongo
     MONGO_URL: str
     MONGO_DATABASE: str
